@@ -1,21 +1,25 @@
-# SUMAIR AHMED DERO
-<!-- GitHub Profile README | AI/ML Developer | Applied AI Researcher -->
+# Sumair Ahmed Dero
+<!-- GitHub Profile README | 2027 | AI/ML Developer & Applied AI Researcher -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:07111F,35:102A56,70:075985,100:06B6D4&text=SUMAIR%20AHMED%20DERO&fontColor=FFFFFF&fontSize=43&fontAlignY=42&animation=fadeIn&stroke=38BDF8&strokeWidth=1" alt="Sumair Ahmed Dero - AI/ML Developer" />
+<!-- ANIMATED PROFILE HEADER -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0891B2&height=230&section=header&text=SUMAIR%20AHMED%20DERO&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=AI%2FML%20DEVELOPER%20%7C%20APPLIED%20AI%20RESEARCHER&descAlignY=59&descSize=17&animation=fadeIn" width="100%" alt="Sumair Ahmed Dero animated profile header"/>
+
+<!-- ANIMATED PROFESSIONAL INTRODUCTION -->
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=850&height=90&lines=Final-Year+Artificial+Intelligence+Student;AI%2FML+Developer+%7C+Applied+AI+Researcher;Machine+Learning+%7C+Deep+Learning;Computer+Vision+%7C+Natural+Language+Processing;Agentic+AI+%7C+Intelligent+Systems;Building+Intelligent+Solutions+for+Real+Problems" alt="Animated professional introduction"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=750&height=90&lines=AI%2FML+Developer+%7C+Applied+AI+Researcher;Machine+Learning+%7C+Deep+Learning;Computer+Vision+%7C+Natural+Language+Processing;Agentic+AI+%7C+Intelligent+Systems;Learning+Deeply.+Building+Intelligently." alt="Animated professional introduction" />
-
-<br/><br/>
+<!-- PROFILE LINKS -->
 
 <a href="https://github.com/SUMAIRDERO62">
-<img src="https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/sumair-ahmed-dero-70ba852a0">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="https://sumair-ahmed-dero-ai-journey.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-Explore-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
@@ -27,254 +31,459 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=SUMAIRDERO62&label=PROFILE%20VIEWS&color=0e75b6&style=flat-square" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=SUMAIRDERO62&label=PROFILE%20VIEWS&color=0891B2&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
 ---
 
-## 01. Professional Introduction
+## 01 · Professional Introduction
 
-Hello! I'm **Sumair Ahmed Dero**, a final-year BS Artificial Intelligence student at the **University of Sindh, Jamshoro, Pakistan**, working toward graduation in 2027.
+Hello! I'm **Sumair Ahmed Dero**, a final-year **BS Artificial Intelligence student at the University of Sindh, Jamshoro, Pakistan**, working toward graduation in 2027.
 
-I am an **AI/ML Developer and Applied AI Researcher** passionate about developing intelligent systems that solve practical problems.
+I am an **AI/ML Developer and Applied AI Researcher** interested in building intelligent systems that solve practical, real-world problems.
 
-My technical interests span:
+My work brings together artificial intelligence, machine learning, software engineering, and research. I enjoy transforming ideas into complete applications — from problem analysis and data preparation to model development, APIs, interfaces, testing, and documentation.
 
-- Machine Learning and Deep Learning
-- Computer Vision and Image Processing
-- Natural Language Processing
-- Agentic AI and Generative AI
-- AI-Assisted Developer Tools
-- MLOps and Reliable Machine Learning Systems
+### My Core Areas
 
-I enjoy building complete AI applications, from problem analysis and data preprocessing to model development, API integration, interfaces, testing, and documentation.
+- **Machine Learning:** Model development, feature engineering, experimentation, and evaluation.
+- **Deep Learning:** Neural networks, CNNs, and sequential learning architectures.
+- **Computer Vision:** Object detection, tracking, image processing, and face recognition.
+- **Natural Language Processing:** Text processing, language technologies, and low-resource NLP, particularly Sindhi.
+- **Agentic AI:** Autonomous research workflows and intelligent AI applications.
+- **Generative AI:** LLM-powered applications, conversational systems, and AI assistants.
+- **AI Engineering:** Python development, backend APIs, databases, testing, and maintainable architecture.
+- **MLOps:** Data quality, drift detection, model reliability, and production-oriented workflows.
 
-My particular research interest is **low-resource language processing**, especially technologies that can help bring underrepresented languages into the modern AI ecosystem.
-
-> My philosophy: Don't just train a model. Understand the problem, engineer the solution, evaluate the results, and make it useful.
+> My engineering philosophy: Don't just train a model. Understand the problem, engineer the solution, evaluate the results, and make it useful.
 
 ---
 
-## 02. Academic Journey
+## 02 · Academic Journey
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/ACADEMIC_STATUS-FINAL_YEAR-0891B2?style=for-the-badge" alt="Final year academic status"/>
+
+</div>
 
 | Academic Detail | Information |
 |:---|:---|
-| Current Degree | BS Artificial Intelligence |
+| Degree | Bachelor of Science in Artificial Intelligence |
 | Institution | University of Sindh |
+| Department | Institute of Mathematics and Computer Science |
 | Location | Jamshoro, Sindh, Pakistan |
-| Academic Stage | Final Year |
+| Current Stage | Final Year |
+| Academic Timeline | 2024–2027 |
 | Expected Graduation | 2027 |
 | Additional Qualification | Bachelor of Arts (BA), Shahdadpur |
 
----
-
-## 03. Technical Interests
-
-| Domain | Areas of Focus |
-|:---|:---|
-| Machine Learning | Classification, regression, predictive modeling, evaluation |
-| Deep Learning | Neural networks, CNN, CNN-LSTM |
-| Computer Vision | Object detection, tracking, face recognition |
-| NLP | Text processing, tokenization, language technologies |
-| Agentic AI | Autonomous research workflows and intelligent agents |
-| Generative AI | LLM-powered applications and AI assistants |
-| MLOps | Data validation, drift detection, monitoring |
-| Software Engineering | APIs, databases, testing, maintainable architecture |
+**My academic focus:** Connecting theoretical AI knowledge with practical implementation, experimentation, research, and software engineering.
 
 ---
 
-## 04. Featured Engineering Projects
+## 03 · Professional Experience
 
-My selected projects demonstrate practical experimentation and software engineering across different areas of AI.
+### Artificial Intelligence Intern — Syntecxhub
 
-### Artificial Intelligence & Agentic Systems
+**September 2026 – Present | Remote**
 
-**1. Autonomous AI Research Agent**
+- Participating in applied AI and machine-learning development activities.
+- Working with Python-based AI development and machine-learning workflows.
+- Strengthening practical engineering skills through project-oriented learning.
 
-<a href="https://github.com/SUMAIRDERO62/Autonomous-AI-Research-Agent">
-<img src="https://img.shields.io/badge/EXPLORE-Autonomous_AI_Research_Agent-0B7285?style=for-the-badge&logo=robot" alt="Autonomous AI Research Agent"/>
-</a>
+### Research Assistant — ORIC / BBSHRRDB
 
-An autonomous research workflow designed to search for information, examine sources, and produce structured research reports with citations.
+**April 2026 – Present | University of Sindh**
 
-**2. Memory Chat AI**
+- Supporting research-related activities and technical documentation.
+- Engaging with applied research and data-analysis workflows.
+- Developing research and technical communication skills.
 
-<a href="https://github.com/SUMAIRDERO62/memory-chat-token-budgeted-ai">
-<img src="https://img.shields.io/badge/EXPLORE-Memory_Chat_AI-2563EB?style=for-the-badge&logo=openai" alt="Memory Chat AI"/>
-</a>
+### Developer — ArchR Technologies
 
-A conversational AI application featuring persistent memory, personas, streaming responses, and token-budget management.
+**December 2024 – January 2025 | Remote**
 
-**3. Studyforge AI**
+- Worked on Python and Scikit-learn-based development tasks.
+- Gained experience with data collection, preprocessing, and feature engineering.
+- Explored practical software development and machine-learning workflows.
 
-<a href="https://github.com/SUMAIRDERO62/Studyforge-AI">
-<img src="https://img.shields.io/badge/EXPLORE-Studyforge_AI-7C3AED?style=for-the-badge" alt="Studyforge AI"/>
-</a>
+---
 
-A learning platform combining authentication, quizzes, and AI-assisted study support.
+## 04 · Research & Publications
 
-### Computer Vision & Deep Learning
+<div align="center">
 
-**4. Real-Time Vehicle Detection**
+<img src="https://img.shields.io/badge/RESEARCH-PEER--REVIEWED%20PUBLICATION-0891B2?style=for-the-badge" alt="Research publication"/>
 
-<a href="https://github.com/SUMAIRDERO62/real-time-vehicle-detection">
-<img src="https://img.shields.io/badge/EXPLORE-Real_Time_Vehicle_Detection-0891B2?style=for-the-badge&logo=opencv" alt="Vehicle Detection"/>
-</a>
+</div>
+
+### An Automated Data Quality and Drift Remediation Pipeline for Production Machine Learning Systems
+
+**Journal:** Spectrum of Engineering Sciences  
+**Volume:** 4 | **Issue:** 3 | **Pages:** 4935–4956  
+**Publication Date:** March 31, 2026
+
+**Research DOI:** [10.5281/zenodo.21847973](https://doi.org/10.5281/zenodo.21847973)
+
+**Research Overview**
+
+This research explores an automated MLOps pipeline designed to address data-quality problems and detect data drift in production machine-learning systems.
+
+The proposed workflow investigates the integration of:
+
+- Data validation using Great Expectations.
+- Data drift detection using Evidently AI.
+- Statistical drift analysis.
+- Automated data remediation and outlier handling.
+- Data storage and pipeline orchestration.
+
+**Technologies explored:** Python, Great Expectations, Evidently AI, Apache Airflow, PostgreSQL, and Parquet.
+
+**Research Direction:** Reliable machine learning systems, production MLOps, data quality, and intelligent automation.
+
+---
+
+## 05 · Featured Engineering Projects
+
+I enjoy building practical AI applications that combine experimentation, software engineering, and problem-solving.
+
+The following projects represent selected areas of my development journey.
+
+### 01. Artificial Intelligence & Agentic Systems
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Autonomous AI Research Agent**
+
+<img src="https://img.shields.io/badge/DOMAIN-Agentic_AI-0891B2?style=flat-square" alt="Agentic AI"/>
+
+An autonomous research workflow designed to search for information, examine sources, and generate structured research reports with citations.
+
+**Focus:** Research automation, source verification, and intelligent workflows.
+
+<br/>
+
+<a href="https://github.com/SUMAIRDERO62/Autonomous-AI-Research-Agent">View Repository →</a>
+
+</td>
+<td width="50%" valign="top">
+
+**Memory Chat AI**
+
+<img src="https://img.shields.io/badge/DOMAIN-Conversational_AI-2563EB?style=flat-square" alt="Conversational AI"/>
+
+A conversational AI application exploring persistent memory, personas, streaming responses, and token-budget management.
+
+**Focus:** Conversational systems and memory management.
+
+<br/>
+
+<a href="https://github.com/SUMAIRDERO62/memory-chat-token-budgeted-ai">View Repository →</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Studyforge AI**
+
+<img src="https://img.shields.io/badge/DOMAIN-AI_Education-7C3AED?style=flat-square" alt="AI Education"/>
+
+A full-stack learning platform featuring authentication, quizzes, and AI-assisted study support.
+
+**Focus:** Educational technology and intelligent applications.
+
+<br/>
+
+<a href="https://github.com/SUMAIRDERO62/Studyforge-AI">View Repository →</a>
+
+</td>
+<td width="50%" valign="top">
+
+**AI-Powered Resume Builder**
+
+<img src="https://img.shields.io/badge/DOMAIN-AI_Application-0369A1?style=flat-square" alt="AI application"/>
+
+An AI-assisted resume-building application focused on structured content and useful resume generation.
+
+**Focus:** AI-assisted content generation.
+
+<br/>
+
+<a href="https://github.com/SUMAIRDERO62/AI-Powered-Resume-Builder">View Repository →</a>
+
+</td>
+</tr>
+</table>
+
+### 02. Computer Vision & Deep Learning
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Real-Time Vehicle Detection**
+
+<img src="https://img.shields.io/badge/DOMAIN-Computer_Vision-0891B2?style=flat-square" alt="Computer Vision"/>
 
 YOLOv8-based vehicle detection, tracking, and unique vehicle counting through an interactive interface.
 
-**5. Face Recognition Attendance System**
+**Focus:** Object detection, tracking, and video analytics.
 
-<a href="https://github.com/SUMAIRDERO62/face-recognition-attendance-system">
-<img src="https://img.shields.io/badge/EXPLORE-Face_Recognition_Attendance-0F766E?style=for-the-badge&logo=python" alt="Face Recognition"/>
-</a>
+<br/>
+
+<a href="https://github.com/SUMAIRDERO62/real-time-vehicle-detection">View Repository →</a>
+
+</td>
+<td width="50%" valign="top">
+
+**Face Recognition Attendance System**
+
+<img src="https://img.shields.io/badge/DOMAIN-Face_Recognition-0F766E?style=flat-square" alt="Face Recognition"/>
 
 A face-recognition attendance application using SQLite persistence and duplicate-entry prevention.
 
-**6. Speech Emotion Recognition**
+**Focus:** Image recognition and attendance automation.
 
-<a href="https://github.com/SUMAIRDERO62/speech-emotion-recognition">
-<img src="https://img.shields.io/badge/EXPLORE-Speech_Emotion_Recognition-9333EA?style=for-the-badge&logo=pytorch" alt="Speech Emotion Recognition"/>
-</a>
+<br/>
+
+<a href="https://github.com/SUMAIRDERO62/face-recognition-attendance-system">View Repository →</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Speech Emotion Recognition**
+
+<img src="https://img.shields.io/badge/DOMAIN-Deep_Learning-9333EA?style=flat-square" alt="Deep Learning"/>
 
 A CNN-LSTM deep-learning approach to classifying emotional information from speech audio.
 
-### AI Developer Tools
+**Focus:** Audio processing and neural networks.
 
-**7. AI-Powered Code Review Bot**
+<br/>
 
-<a href="https://github.com/SUMAIRDERO62/-AI-Powered-Code-Review-Bot">
-<img src="https://img.shields.io/badge/EXPLORE-AI_Code_Review_Bot-1D4ED8?style=for-the-badge&logo=github" alt="Code Review Bot"/>
-</a>
+<a href="https://github.com/SUMAIRDERO62/speech-emotion-recognition">View Repository →</a>
 
-An AST-based Python code-analysis tool that identifies code-quality issues and produces review reports.
+</td>
+<td width="50%" valign="top">
 
-**8. AI-Powered Resume Builder**
+**HireLens-AI**
 
-<a href="https://github.com/SUMAIRDERO62/AI-Powered-Resume-Builder">
-<img src="https://img.shields.io/badge/EXPLORE-AI_Resume_Builder-0369A1?style=for-the-badge" alt="AI Resume Builder"/>
-</a>
+<img src="https://img.shields.io/badge/DOMAIN-AI%20%26%20Recruitment-2563EB?style=flat-square" alt="AI recruitment"/>
 
-An AI-assisted resume-building application focused on structured content and useful resume generation.
+An AI-powered resume evaluation application focused on structured CV assessment, ATS compatibility, and actionable feedback.
+
+**Focus:** Resume analysis and AI-assisted evaluation.
+
+<br/>
+
+<a href="https://github.com/SUMAIRDERO62/HireLens-AI">View Repository →</a>
+
+</td>
+</tr>
+</table>
+
+### 03. AI Developer Tools
+
+**AI-Powered Code Review Bot**
+
+<img src="https://img.shields.io/badge/DOMAIN-Developer_Tools-1D4ED8?style=flat-square" alt="Developer tools"/>
+
+An AST-based Python code-analysis tool designed to identify code-quality issues, analyze source code, and generate review reports.
+
+**Focus:** Static analysis, code quality, and developer productivity.
+
+<a href="https://github.com/SUMAIRDERO62/-AI-Powered-Code-Review-Bot">View Repository →</a>
 
 <div align="center">
 
 <br/>
 
 <a href="https://github.com/SUMAIRDERO62?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-Visit_My_GitHub-111827?style=for-the-badge&logo=github" alt="Explore all repositories"/>
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-Visit_My_GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore all projects"/>
 </a>
 
 </div>
 
 ---
 
-## 05. Research & Publications
+## 06 · Technical Skills & Technology Stack
 
-### An Automated Data Quality and Drift Remediation Pipeline for Production Machine Learning Systems
-
-**Publication:** Spectrum of Engineering Sciences  
-**Volume:** 4, Issue 3  
-**Pages:** 4935–4956  
-**Published:** March 31, 2026
-
-This research explores an automated MLOps pipeline that integrates data validation, statistical drift detection, data remediation, storage, and orchestration into a unified workflow.
-
-The research investigates how production machine-learning systems can identify changing data distributions and respond systematically to data-quality problems.
-
-**Technologies explored:**
-
-- Great Expectations
-- Evidently AI
-- Apache Airflow
-- PostgreSQL
-- Parquet
-- Python
-
-**Research DOI:** [10.5281/zenodo.21847973](https://doi.org/10.5281/zenodo.21847973)
-
----
-
-## 06. Professional Experience
-
-### Artificial Intelligence Intern — Syntecxhub
-
-**September 2026 – Present | Remote**
-
-Contributing to applied AI/ML development and Python-based machine-learning workflows.
-
-### Research Assistant — ORIC / BBSHRRDB, University of Sindh
-
-**April 2026 – Present**
-
-Supporting research-related activities, technical documentation, and data-analysis workflows.
-
-### Developer — ArchR Technologies
-
-**December 2024 – January 2025 | Remote**
-
-Worked on Python and Scikit-learn machine-learning workflows, data collection, preprocessing, and feature engineering.
-
----
-
-## 07. Technology Stack
+My technical toolkit covers AI development, data science, backend engineering, and application development.
 
 ### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,js,ts&theme=dark" alt="Programming languages"/>
+<img src="https://skillicons.dev/icons?i=python,js,ts&theme=dark" alt="Python, JavaScript and TypeScript"/>
 </p>
 
 ### Machine Learning & Deep Learning
 
 <p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" alt="Machine learning and deep learning"/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark" alt="PyTorch and TensorFlow"/>
 </p>
+
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLOv8-111111?style=flat-square)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+
+### Data Science & Visualization
+
+<p>
+<img src="https://skillicons.dev/icons?i=numpy,pandas&theme=dark" alt="NumPy and Pandas"/>
+</p>
+
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 ### Backend & Application Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=fastapi,flask,react,nodejs&theme=dark" alt="Backend and application development"/>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,streamlit,react,nodejs&theme=dark" alt="Backend and application development"/>
 </p>
 
-### Data Science & Databases
+### Databases & Data Management
 
 <p>
-<img src="https://skillicons.dev/icons?i=numpy,pandas,postgres,sqlite&theme=dark" alt="Data science and databases"/>
+<img src="https://skillicons.dev/icons?i=postgres,sqlite&theme=dark" alt="PostgreSQL and SQLite"/>
 </p>
 
-### Engineering Tools
+### Engineering & Development Tools
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode&theme=dark" alt="Engineering tools"/>
 </p>
 
-**Additional technologies:** Scikit-learn, YOLOv8, Streamlit, SQLAlchemy, Pytest, Plotly, Jupyter Notebook, REST APIs, and GitHub Actions.
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square)
+
+**Currently exploring:** Microsoft Azure, MLOps, model monitoring, LLM applications, RAG, and scalable AI deployment.
 
 ---
 
-## 08. GitHub Analytics
+## 07 · Certifications & Professional Development
+
+### AI Architect — Six-Month Training Course
+
+**September 2025 – March 2026 | Batch I**
+
+PMU-ORIC, University of Sindh, under BBSHRRDB, Government of Sindh.
+
+### Vibe Engineering with AI Agents
+
+**August – October 2026 | Batch 1**
+
+Saylani Mass IT Training.
+
+[View Certificate](https://emraskills.com/certificate/ES-2026-065E6C43)
+
+---
+
+## 08 · Research Interests
+
+I am particularly interested in research and engineering challenges at the intersection of AI and real-world applications.
+
+| Research Area | Interest |
+|:---|:---|
+| Low-Resource NLP | Language processing, especially Sindhi NLP |
+| Machine Learning | Model evaluation and reliable prediction |
+| Computer Vision | Intelligent perception and object detection |
+| Agentic AI | Autonomous agents and research automation |
+| MLOps | Data quality, drift detection, and monitoring |
+| Responsible AI | Explainability, evaluation, and reliability |
+
+**Long-term direction:** Contributing to practical AI research, particularly technologies that can make intelligent systems more accessible to underrepresented languages and communities.
+
+---
+
+## 09 · Current Learning & Development
+
+As I progress through my final year, I am focusing on strengthening my research and engineering capabilities.
+
+- Advanced machine learning and deep learning.
+- LLM application architecture, RAG, and agentic workflows.
+- Low-resource NLP research and language-specific evaluation.
+- MLOps, model monitoring, and automated data quality.
+- Azure, Docker, and cloud-based AI deployment.
+- Software architecture, testing, and reproducibility.
+- Research methodology and experimental evaluation.
+
+---
+
+## 10 · Final-Year Journey & 2027 Goals
 
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3500&pause=1200&color=22D3EE&center=true&vCenter=true&width=700&height=50&lines=2027%3A+Building+the+Next+Chapter;From+Academic+Learning+to+Applied+AI+Engineering;Research.+Experiment.+Build.+Improve." alt="Animated final-year journey"/>
+
+</div>
+
+My final-year priorities:
+
+1. Complete my BS Artificial Intelligence degree in 2027.
+2. Develop a technically meaningful and research-oriented Final Year Project.
+3. Strengthen my AI/ML engineering and software development portfolio.
+4. Conduct meaningful research and improve my academic research profile.
+5. Build reliable, end-to-end intelligent applications.
+6. Improve cloud engineering, MLOps, and deployment capabilities.
+7. Contribute to open-source AI and research communities.
+8. Pursue AI/ML engineering and research opportunities.
+
+---
+
+## 11 · Professional Opportunities
+
+I welcome opportunities to learn, collaborate, contribute, and grow in the AI ecosystem.
+
+- AI/ML Engineering Internships.
+- Applied Artificial Intelligence Development.
+- Machine Learning and Deep Learning Research.
+- Computer Vision and NLP Projects.
+- Agentic AI and Generative AI Development.
+- Academic and Research Collaboration.
+- Final-Year Project Collaboration.
+- Open-Source Contributions.
+
+If you're working on an interesting AI problem, research idea, or meaningful technical project, I'd be happy to connect.
+
+---
+
+## 12 · GitHub Analytics & Development Activity
+
+<div align="center">
+
+<!-- GITHUB STATISTICS -->
+
 <img height="175" src="https://github-readme-stats.vercel.app/api?username=SUMAIRDERO62&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+
+<!-- MOST USED LANGUAGES -->
 
 <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SUMAIRDERO62&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages"/>
 
 <br/><br/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=SUMAIRDERO62&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+<!-- CONTRIBUTION STREAK -->
+
+<img src="https://streak-stats.demolab.com?user=SUMAIRDERO62&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SUMAIRDERO62&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity"/>
+<!-- CONTRIBUTION ACTIVITY GRAPH -->
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SUMAIRDERO62&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph"/>
 
 </div>
 
 ---
 
-## 09. Contribution Journey
+## 13 · Contribution Journey
 
 <div align="center">
 
@@ -282,60 +491,42 @@ Worked on Python and Scikit-learn machine-learning workflows, data collection, p
 
 </div>
 
-*Note: This animation requires a configured GitHub Actions workflow that generates the contribution SVG and publishes it to the output branch.*
+*The contribution animation requires a GitHub Actions workflow that generates the SVG and publishes it to the `output` branch.*
 
 ---
 
-## 10. Current Learning & Development Goals
-
-As I progress through my final year, my focus is on strengthening my engineering and research capabilities.
-
-- Advancing practical machine-learning and deep-learning engineering.
-- Exploring agentic AI and LLM application architecture.
-- Strengthening NLP research, particularly low-resource languages.
-- Improving model evaluation, testing, and reproducibility.
-- Exploring cloud deployment, Azure, Docker, and MLOps.
-- Building reliable and scalable intelligent applications.
-- Developing meaningful research-driven final-year project ideas.
-
----
-
-## 11. Professional Opportunities
-
-I welcome opportunities involving:
-
-- AI/ML Engineering Internships
-- Machine Learning Research
-- Applied AI Development
-- Computer Vision and NLP
-- Agentic AI and Generative AI
-- Research Collaboration
-- Open-Source Development
-- Final-Year Project Collaboration
-
----
-
-## 12. Let's Connect
+## 14 · Let's Connect
 
 <div align="center">
 
+**Have an AI idea, research opportunity, or interesting project? Let's connect.**
+
+<br/>
+
 <a href="https://github.com/SUMAIRDERO62">
-<img src="https://img.shields.io/badge/GitHub-SUMAIRDERO62-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-SUMAIRDERO62-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <a href="https://www.linkedin.com/in/sumair-ahmed-dero-70ba852a0">
-<img src="https://img.shields.io/badge/LinkedIn-Sumair_Ahmed_Dero-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Sumair_Ahmed_Dero-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <a href="https://sumair-ahmed-dero-ai-journey.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Explore_My_Journey-2563EB?style=for-the-badge&logo=googlechrome" alt="Portfolio"/>
+<img src="https://img.shields.io/badge/Portfolio-Explore_My_Journey-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
 
 <a href="mailto:sumairdero62@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail" alt="Email"/>
+<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 <br/><br/>
+
+**Sumair Ahmed Dero**
+
+*Final-Year Artificial Intelligence Student*  
+*AI/ML Developer · Applied AI Researcher*
+
+<br/>
 
 **Learning Deeply · Building Practically · Researching Responsibly**
 
@@ -347,6 +538,8 @@ I welcome opportunities involving:
 
 <div align="center">
 
-<sub>Designed and maintained by Sumair Ahmed Dero | AI/ML Developer & Applied AI Researcher</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:164E63,100:0F172A&height=130&section=footer" width="100%" alt="Animated profile footer"/>
+
+<sub>Designed and maintained by Sumair Ahmed Dero · 2027</sub>
 
 </div>
