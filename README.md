@@ -296,6 +296,7 @@ I welcome opportunities involving:
 \<img src="[https://img.shields.io/badge/GitHub-SUMAIRDERO62-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-SUMAIRDERO62-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>
 \</a>
 
+
 \<a href="[https://www.linkedin.com/in/sumair-ahmed-dero-70ba852a0](https://www.linkedin.com/in/sumair-ahmed-dero-70ba852a0)">
 \<img src="[https://img.shields.io/badge/LinkedIn-Sumair%20Ahmed%20Dero-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Sumair%20Ahmed%20Dero-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>
 \</a>
